@@ -20,6 +20,45 @@
   <li><strong>Aplicar el conocimiento del bootcamp:</strong> Integrar y poner en práctica los conocimientos adquiridos en el plan de estudios del bootcamp de Data Analysis de BIT, con el fin de consolidar mi formación y preparación profesional.</li>
   </ul>
 </div>
+
+## Estructura
+
+```text
+├── bin/         Scripts ejecutables
+├── data/        Datos originales (raw) y geográficos (external)
+├── docs/        Notas y retroalimentación de las actividades
+├── notebooks/   Entregas del bootcamp, en orden
+├── reports/     Gráficas exportadas
+├── src/         Código compartido por los notebooks (paquete proyectos_bit)
+└── pyproject.toml
+```
+
+## Notebooks
+
+| Notebook | Tema |
+| --- | --- |
+| [01](notebooks/01_carga_datos_csv.ipynb) | Carga de datos CSV |
+| [02](notebooks/02_visualizacion_salud.ipynb) | Visualización de la capacidad instalada en salud |
+| [03-04](notebooks/03_04_analisis_geografico.ipynb) | Análisis geográfico por departamento |
+| [05](notebooks/05_postgresql.ipynb) | Carga y consulta en PostgreSQL |
+| [06](notebooks/06_api_alpha_vantage.ipynb) | Obtención de datos desde la API de Alpha Vantage |
+| [07](notebooks/07_data_wrangling.ipynb) | Limpieza de datos |
+| [08](notebooks/08_proyecto_final.ipynb) | Proyecto final: rendimiento de estudiantes |
+
+## Instalación
+
+En Windows (PowerShell), desde la raíz del repositorio:
+
+```powershell
+python -m venv .venv
+.venv\Scripts\Activate.ps1
+pip install -e .
+python bin/verificar_datos.py
+jupyter lab
+```
+
+Los notebooks 05 y 06 necesitan credenciales: copia `.env.example` como `.env` y complétalo.
+
 <br>
 <br>
 <div align="center">

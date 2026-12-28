@@ -1,4 +1,25 @@
-*/myenv/
-*/env/
+# Entornos virtuales
+env/
+venv/
+.venv/
+myenv/
+
+# Credenciales
+.env
 *.env
-Actividad_1/myenv/
+
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+build/
+dist/
+
+# Jupyter
+.ipynb_checkpoints/
+
+# IDE y sistema operativo
+.idea/
+.vscode/
+.DS_Store
+Thumbs.db

@@ -1,0 +1,31 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "proyectos-bit"
+version = "0.1.0"
+description = "Proyectos del bootcamp de Data Analysis de BIT"
+readme = "README.md"
+requires-python = ">=3.10"
+dependencies = [
+    "pandas>=2.2",
+    "numpy",
+    "matplotlib",
+    "seaborn",
+    "geopandas",
+    "folium",
+    "branca",
+    "plotly",
+    "nbformat",
+    "requests",
+    "scikit-learn",
+    "xgboost",
+    "sqlalchemy>=2.0",
+    "psycopg2-binary",
+    "python-dotenv",
+    "jupyterlab",
+]
+
+[tool.setuptools.packages.find]
+where = ["src"]
